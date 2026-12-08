@@ -1,0 +1,5 @@
+version: "2"
+linters:
+  enable: [errcheck, govet, staticcheck, unused, ineffassign, revive, gosec, bodyclose, contextcheck, errorlint]
+formatters:
+  enable: [gofmt, goimports]
